@@ -33,7 +33,7 @@ def beep(key, pattern="short"):
     last_beep[key] = now
 
     def b(freq, dur):
-        winsound.Beep(freq, dur)
+        winsound.Beep(freq, dur) 
 
     if pattern == "mode":
         b(900, 250)
