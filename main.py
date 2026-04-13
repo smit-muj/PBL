@@ -295,7 +295,7 @@ def main():
         draw_panel(frame, MODE, last_status, fps, det_count, best_threat_score, threat_line)
 
         cv2.imshow("Smart Stick (OCR DEMO)", frame)
-
+        cv2.setWindowProperty("Smart Stick (OCR DEMO)", cv2.WND_PROP_TOPMOST, 1)
         key = cv2.waitKey(1) & 0xFF
 
         if key == ord("q"):
