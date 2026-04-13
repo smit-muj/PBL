@@ -4,7 +4,7 @@ def gate_decision(label, in_zone, mode, is_priority):
     severity = "LOW"
     gate_type = "DETECTION"
     message = f"Detected {label}"
-
+ 
     if in_zone and label in {"person", "car", "bicycle", "truck", "bus"}:
         severity = "HIGH"
         gate_type = "ALERT_CANDIDATE"
